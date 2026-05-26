@@ -1,0 +1,34 @@
+{
+    "name": "@flowiseai/omniroute-nodes",
+    "version": "0.1.0",
+    "description": "OmniFlow Integration nodes for Flowise with deep OmniRoute routing, MCP, guardrails, and chat model support.",
+    "private": true,
+    "license": "Apache-2.0",
+    "type": "commonjs",
+    "main": "dist/src/index.js",
+    "files": ["dist", "credentials", "assets"],
+    "scripts": {
+        "clean": "rimraf dist",
+        "build": "tsc -p tsconfig.json && node copy-assets.js",
+        "dev": "pnpm build",
+        "typecheck": "tsc -p tsconfig.json --noEmit"
+    },
+    "dependencies": {
+        "@langchain/core": "1.1.20",
+        "@modelcontextprotocol/sdk": "1.29.0",
+        "axios": "1.15.0",
+        "crypto-js": "^4.2.0",
+        "object-hash": "^3.0.0",
+        "zod": "^4.3.6"
+    },
+    "devDependencies": {
+        "@types/node": "^20.19.0",
+        "@types/object-hash": "^3.0.6",
+        "rimraf": "^5.0.5",
+        "typescript": "^5.4.5"
+    },
+    "engines": {
+        "node": ">=20",
+        "pnpm": ">=9.0.0"
+    }
+}

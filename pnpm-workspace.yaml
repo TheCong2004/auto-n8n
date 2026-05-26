@@ -1,0 +1,20 @@
+packages:
+  - 'packages/*'
+allowBuilds:
+  '@swc/core': true
+  core-js: true
+  core-js-pure: true
+  couchbase: true
+  cpu-features: true
+  cypress: true
+  es5-ext: true
+  esbuild: true
+  faiss-node: true
+  grpc-tools: true
+  msgpackr-extract: true
+  protobufjs: true
+  puppeteer: true
+  sharp: true
+  sqlite3: true
+  ssh2: true
+  unrs-resolver: true
